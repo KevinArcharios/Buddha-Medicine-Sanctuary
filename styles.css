@@ -1,0 +1,1108 @@
+/* ==========================================================================
+   Medicine Buddha Sanctuary — Calming Lapis Lazuli & Chill Modern Minimal
+   - Zero Serif Fonts: 100% Chill, Modern, Clean Sans-Serif (Outfit + Plus Jakarta Sans)
+   - Calming Lapis Lazuli Atmosphere: Sky Lapis Mist, Calming Ultramarine & Soft Azure
+   - Balanced, spacious, and very soothing for the eyes
+   ========================================================================== */
+
+:root {
+  /* ── Calming Lapis Lazuli Atmosphere Palette ── */
+  --bg-lapis-mist: #F4F7FB;       /* Calming soft mist with a whisper of lapis blue */
+  --bg-lapis-subtle: #EBF1F8;     /* Slightly deeper soothing blue-gray for alt sections */
+  --bg-card: #FFFFFF;             /* Pure clean card surfaces */
+  --bg-card-hover: #F8FAFD;
+
+  /* ── Lapis Lazuli Color Spectrum (Menenteramkan & Sakral) ── */
+  --lapis-primary: #183B70;       /* Rich, calm lapis lazuli - main text & titles */
+  --lapis-interactive: #215199;   /* Lapis active hover & primary interaction */
+  --lapis-azure: #336EC4;         /* Radiant sky lapis accent */
+  --lapis-soft: #D7E3F4;          /* Soft gentle lapis pill/tag background */
+  --lapis-tint: rgba(24, 59, 112, 0.06);
+  --lapis-glow: rgba(33, 81, 153, 0.16);
+
+  /* ── Soft Warm Gold (Complementary & Harmonious) ── */
+  --gold-warm: #C59A4E;
+  --gold-soft: #E2C288;
+  --gold-hairline: rgba(197, 154, 78, 0.3);
+
+  /* ── Text Hierarchy (Chill & Very Legible) ── */
+  --text-main: #14284B;           /* Deep lapis-tinted charcoal for maximum contrast without harshness */
+  --text-muted: #4F6382;          /* Soothing blue-slate for secondary copy */
+  --text-light: #7E92B0;          /* Gentle lapis slate for captions & hints */
+
+  /* ── Hairline Borders ── */
+  --border-hairline: #DCE5F0;     /* Clean, calm lapis-tinted hairline border */
+  --border-subtle: #E8EFF7;
+
+  /* ── 100% Modern Sans Typography (NO SERIF) ── */
+  --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --base-font-size: 16px;
+
+  /* ── Spacing & Geometry ── */
+  --max-width: 1140px;
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-pill: 9999px;
+
+  /* ── Silk-like Chill Motion ── */
+  --ease-chill: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-smooth: 400ms;
+}
+
+/* ── Typography & Base Reset ── */
+html {
+  font-size: var(--base-font-size);
+  scroll-behavior: smooth;
+  background-color: var(--bg-lapis-mist);
+  color: var(--text-main);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.72;
+  color: var(--text-main);
+  background-color: var(--bg-lapis-mist);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ── Accessible Focus Indicator ── */
+:focus-visible {
+  outline: 2px solid var(--lapis-azure);
+  outline-offset: 3px;
+}
+
+/* ── Keyboard Skip Link ── */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--lapis-primary);
+  color: #FFFFFF;
+  padding: 0.75rem 1.5rem;
+  z-index: 9999;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 0 0 var(--radius-xs) var(--radius-xs);
+}
+.skip-link:focus {
+  left: 1.5rem;
+  top: 1.5rem;
+}
+
+/* ── Modern Chill Sans Headings (Outfit) ── */
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.2;
+  margin-top: 0;
+  color: var(--lapis-primary);
+  letter-spacing: -0.02em;
+}
+
+h1 { font-size: clamp(2.3rem, 4.6vw, 3.8rem); font-weight: 600; }
+h2 { font-size: clamp(1.75rem, 3.2vw, 2.6rem); font-weight: 600; }
+h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); font-weight: 500; }
+
+p {
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+  color: var(--text-muted);
+}
+
+.max-prose {
+  max-width: 55ch;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: 2.5rem;
+  }
+}
+
+/* ── Generous Whitespace Spacing ── */
+.section {
+  padding-block: clamp(4.5rem, 8vw, 7.5rem);
+  position: relative;
+}
+
+.section--alt {
+  background-color: var(--bg-lapis-subtle);
+  border-block: 1px solid var(--border-hairline);
+}
+
+.section-header {
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: clamp(2.75rem, 5vw, 4.25rem);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--lapis-azure);
+  margin-bottom: 0.75rem;
+  background-color: var(--lapis-soft);
+  padding: 0.25rem 0.85rem;
+  border-radius: var(--radius-pill);
+}
+
+.hairline-divider {
+  width: 44px;
+  height: 2px;
+  background-color: var(--lapis-azure);
+  border-radius: var(--radius-pill);
+  margin: 1.25rem auto 1.5rem;
+}
+
+/* ==========================================================================
+   GRAND MAJESTIC LAPIS LAZULI SANCTUARY GATE (First Impression Landing)
+   ========================================================================== */
+.sanctuary-gate {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(3rem, 6vw, 5rem) 1.5rem clamp(4rem, 8vw, 6rem);
+  /* Deep, opulent, sacred lapis lazuli royal gradients */
+  background: radial-gradient(circle at 50% 30%, #1c3c78 0%, #0e2044 50%, #071126 100%);
+  color: #FFFFFF;
+  text-align: center;
+  overflow: hidden;
+  box-shadow: inset 0 0 120px rgba(7, 17, 38, 0.85);
+}
+
+.sanctuary-bg-glow {
+  position: absolute;
+  top: -10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 900px;
+  height: 900px;
+  background: radial-gradient(circle, rgba(78, 140, 246, 0.28) 0%, rgba(33, 81, 153, 0.12) 50%, transparent 70%);
+  pointer-events: none;
+  filter: blur(40px);
+  animation: auraPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes auraPulse {
+  0% { transform: translateX(-50%) scale(0.92); opacity: 0.65; }
+  100% { transform: translateX(-50%) scale(1.08); opacity: 1; }
+}
+
+.sanctuary-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 960px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Floating Sacred Mantra Pill */
+.sacred-mantra-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(226, 194, 136, 0.4);
+  backdrop-filter: blur(12px);
+  padding: 0.45rem 1.25rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #F8E3B6;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.mantra-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #E2C288;
+  box-shadow: 0 0 10px #F8E3B6;
+}
+
+/* Grand Majestic Title */
+.sanctuary-title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4.8rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: #FFFFFF;
+  margin-bottom: 0.85rem;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.5), 0 0 40px rgba(78, 140, 246, 0.4);
+}
+
+.sanctuary-subtitle {
+  font-size: clamp(1rem, 2vw, 1.35rem);
+  font-weight: 400;
+  color: #C8D7F0;
+  max-width: 60ch;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+}
+
+/* Grand 8-Metre Statue Artwork Display */
+.grand-statue-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-block: 0.5rem 2rem;
+  width: 100%;
+}
+
+.statue-aura-glow {
+  position: absolute;
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(78, 140, 246, 0.35) 0%, rgba(20, 44, 102, 0) 70%);
+  filter: blur(35px);
+  pointer-events: none;
+}
+
+.grand-statue-svg {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  position: relative;
+  z-index: 2;
+  filter: drop-shadow(0 20px 50px rgba(0, 0, 0, 0.65)) drop-shadow(0 0 35px rgba(78, 140, 246, 0.45));
+}
+
+.sanctuary-blessing {
+  font-family: var(--font-sans);
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  font-style: italic;
+  color: #F8E3B6;
+  max-width: 50ch;
+  line-height: 1.6;
+  margin-bottom: 2.25rem;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
+}
+
+/* Grand Gate CTA Buttons */
+.sanctuary-gate-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-bottom: 2.25rem;
+}
+
+.btn-gate-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  background: linear-gradient(135deg, #D4A74F 0%, #F5DE9A 50%, #C59A4E 100%);
+  color: #0A1633;
+  padding: 0.95rem 2.25rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 6px 24px rgba(212, 167, 79, 0.45);
+  transition: all var(--duration-smooth) var(--ease-chill);
+}
+.btn-gate-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 32px rgba(245, 222, 154, 0.6);
+  background: linear-gradient(135deg, #E2BA68 0%, #FFFFFF 50%, #D4A74F 100%);
+}
+
+.btn-gate-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+  color: #FFFFFF;
+  padding: 0.95rem 2rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all var(--duration-smooth) var(--ease-chill);
+}
+.btn-gate-secondary:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+/* 36,000 Live Counter Preview Strip */
+.gate-counter-strip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.92rem;
+  color: #B5C9E8;
+  background: rgba(10, 22, 51, 0.6);
+  padding: 0.5rem 1.35rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(78, 140, 246, 0.2);
+}
+.gate-counter-strip strong {
+  color: #FFFFFF;
+}
+.gate-counter-dot {
+  color: #D4A74F;
+  font-weight: bold;
+}
+
+/* Meditative Mouse Scroll Indicator */
+.scroll-down-hint {
+  margin-top: 2rem;
+  display: inline-flex;
+  color: #C8D7F0;
+  text-decoration: none;
+  opacity: 0.75;
+  transition: opacity var(--duration-smooth) var(--ease-chill);
+}
+.scroll-down-hint:hover {
+  opacity: 1;
+}
+
+.scroll-mouse {
+  width: 24px;
+  height: 38px;
+  border: 2px solid rgba(200, 215, 240, 0.5);
+  border-radius: 12px;
+  position: relative;
+}
+.scroll-mouse::after {
+  content: "";
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 7px;
+  background-color: #E2C288;
+  border-radius: 2px;
+  animation: scrollWheel 2s infinite ease-in-out;
+}
+
+@keyframes scrollWheel {
+  0% { transform: translate(-50%, 0); opacity: 0; }
+  40% { opacity: 1; }
+  80% { transform: translate(-50%, 14px); opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* ==========================================================================
+   Single-Row Precision Header (Hidden at Very Top, Reveals Luxuriously on Scroll)
+   ========================================================================== */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  height: 76px;
+  background-color: rgba(244, 247, 251, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(220, 229, 240, 0.7);
+  display: flex;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(20, 40, 75, 0.04);
+  /* Hidden by default on landing page */
+  opacity: 0;
+  transform: translateY(-100%);
+  pointer-events: none;
+  transition: opacity 450ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 450ms cubic-bezier(0.16, 1, 0.3, 1),
+              background-color 450ms cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 450ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Revealed state when user scrolls past landing entrance */
+.site-header.is-scrolled {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+  box-shadow: 0 8px 32px rgba(24, 59, 112, 0.08);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 1.5rem;
+}
+
+/* 1-Line Modern Clean Logo */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: var(--lapis-primary);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.brand__title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Clean Desktop Navigation (whitespace-nowrap) */
+.nav-links {
+  display: none;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 0.95rem;
+  font-weight: 500;
+  white-space: nowrap;
+  position: relative;
+  padding-block: 0.25rem;
+  transition: color var(--duration-smooth) var(--ease-chill);
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--lapis-azure);
+  border-radius: var(--radius-pill);
+  transition: width var(--duration-smooth) var(--ease-chill);
+}
+
+.nav-links a:hover {
+  color: var(--lapis-primary);
+}
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+/* Calming Lapis Pill CTA Button */
+.btn-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  background: linear-gradient(135deg, var(--lapis-primary) 0%, var(--lapis-interactive) 100%);
+  color: #FFFFFF;
+  padding: 0.65rem 1.5rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  box-shadow: 0 4px 16px var(--lapis-glow);
+  transition: all var(--duration-smooth) var(--ease-chill);
+}
+
+.btn-cta:hover {
+  background: linear-gradient(135deg, var(--lapis-interactive) 0%, var(--lapis-azure) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 22px rgba(33, 81, 153, 0.28);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  background-color: #FFFFFF;
+  color: var(--lapis-primary);
+  padding: 0.65rem 1.45rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--border-hairline);
+  transition: all var(--duration-smooth) var(--ease-chill);
+}
+.btn-secondary:hover {
+  border-color: var(--lapis-azure);
+  background-color: var(--lapis-soft);
+}
+
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: #FFFFFF;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+@media (min-width: 992px) {
+  .nav-links { display: flex; }
+  .menu-toggle { display: none; }
+}
+
+/* Mobile Drawer */
+.mobile-drawer {
+  display: none;
+  padding: 1.5rem;
+  background-color: var(--bg-lapis-mist);
+  border-bottom: 1px solid var(--border-hairline);
+}
+.mobile-drawer.is-open { display: block; }
+.mobile-drawer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+.mobile-drawer a {
+  display: block;
+  padding: 0.5rem 0;
+  text-decoration: none;
+  color: var(--text-main);
+  font-size: 1.05rem;
+  font-weight: 500;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+/* ==========================================================================
+   1. Frameless Hero Section (Lapis Lazuli Mist & Free Floating Art)
+   ========================================================================== */
+.hero {
+  background: radial-gradient(circle at 75% 25%, rgba(51, 110, 196, 0.08), transparent 60%),
+              var(--bg-lapis-mist);
+  padding-block: clamp(3rem, 7vw, 6rem) clamp(4rem, 8vw, 7rem);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+@media (min-width: 940px) {
+  .hero-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 5rem;
+  }
+}
+
+.hero__lead {
+  font-size: clamp(1.1rem, 1.8vw, 1.25rem);
+  line-height: 1.78;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+/* Minimalist Progress Component */
+.hero-progress-block {
+  margin-block: 2.25rem 2.5rem;
+}
+
+.hero-progress-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 0.65rem;
+}
+
+.hero-progress-number {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--lapis-primary);
+  letter-spacing: -0.02em;
+}
+
+.hero-progress-pct {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--lapis-azure);
+}
+
+.hero-progress-track {
+  width: 100%;
+  height: 4px;
+  background-color: var(--border-hairline);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.hero-progress-fill {
+  height: 100%;
+  width: 39.67%;
+  background: linear-gradient(90deg, var(--lapis-primary) 0%, var(--lapis-azure) 75%, var(--gold-warm) 100%);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 0 10px rgba(51, 110, 196, 0.3);
+  transition: width 1100ms var(--ease-chill);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.hero-quote {
+  margin-top: 2.75rem;
+  padding-left: 1.5rem;
+  border-left: 2px solid var(--lapis-azure);
+  font-family: var(--font-sans);
+  font-size: 1.12rem;
+  color: var(--lapis-primary);
+  line-height: 1.65;
+  font-style: italic;
+}
+
+.hero-quote cite {
+  display: block;
+  margin-top: 0.45rem;
+  font-style: normal;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Frameless Medicine Buddha Artwork */
+.statue-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+}
+
+.statue-svg {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  display: block;
+  margin-inline: auto;
+  filter: drop-shadow(0 16px 36px rgba(24, 59, 112, 0.1));
+}
+
+.statue-caption {
+  margin-top: 1.25rem;
+  font-size: 0.86rem;
+  color: var(--text-light);
+  line-height: 1.6;
+  max-width: 38ch;
+  margin-inline: auto;
+}
+
+/* ==========================================================================
+   2. The Medicine Buddha (Modern Chill Cards & Mantra Pill)
+   ========================================================================== */
+.grid-cards {
+  display: grid;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .grid-cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+}
+
+.arch-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  padding: 2.25rem 2rem;
+  box-shadow: 0 4px 20px rgba(24, 59, 112, 0.03);
+  transition: all var(--duration-smooth) var(--ease-chill);
+}
+.arch-card:hover {
+  border-color: var(--lapis-azure);
+  background-color: var(--bg-card-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(24, 59, 112, 0.07);
+}
+
+.icon-feather {
+  width: 34px;
+  height: 34px;
+  margin-bottom: 1.25rem;
+  color: var(--lapis-azure);
+}
+
+.mantra-strip {
+  margin-top: 3.5rem;
+  padding: 2.25rem 2rem;
+  background: linear-gradient(135deg, rgba(215, 227, 244, 0.5) 0%, rgba(235, 241, 248, 0.8) 100%);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.mantra-text {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.3vw, 1.7rem);
+  font-weight: 600;
+  color: var(--lapis-primary);
+  margin-bottom: 0;
+  letter-spacing: -0.01em;
+}
+
+/* ==========================================================================
+   3. Offer a Piece (Minimalist Giving Flow < 2 min)
+   ========================================================================== */
+.giving-shell {
+  max-width: 780px;
+  margin-inline: auto;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: clamp(1.75rem, 4vw, 3.25rem);
+  box-shadow: 0 12px 36px rgba(24, 59, 112, 0.05);
+}
+
+.giving-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.currency-select {
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-lapis-mist);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
+.preset-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+@media (min-width: 600px) {
+  .preset-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.preset-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 1.05rem 1.2rem;
+  min-height: 86px;
+  border-radius: var(--radius-xs);
+  border: 1.5px solid var(--border-hairline);
+  background-color: var(--bg-lapis-mist);
+  color: var(--text-main);
+  cursor: pointer;
+  transition: all var(--duration-smooth) var(--ease-chill);
+}
+.preset-btn:hover {
+  border-color: var(--lapis-azure);
+  background-color: #FFFFFF;
+}
+.preset-btn[aria-pressed="true"] {
+  border-color: var(--lapis-primary);
+  background-color: var(--lapis-soft);
+  box-shadow: 0 0 0 1px var(--lapis-primary);
+}
+
+.preset-btn__label {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+.preset-btn__pieces {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--lapis-primary);
+}
+.preset-btn__amount {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-main);
+}
+
+.form-hint {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  margin-bottom: 0.55rem;
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-hairline);
+  background-color: var(--bg-lapis-mist);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  transition: border-color var(--duration-smooth) var(--ease-chill);
+}
+.form-input:focus,
+.form-textarea:focus {
+  border-color: var(--lapis-azure);
+  background-color: #FFFFFF;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.phrase-chip {
+  background: var(--bg-lapis-subtle);
+  border: 1px solid var(--border-hairline);
+  color: var(--text-main);
+  border-radius: var(--radius-pill);
+  padding: 0.35rem 0.9rem;
+  font-size: 0.84rem;
+  cursor: pointer;
+  transition: all var(--duration-smooth) var(--ease-chill);
+}
+.phrase-chip:hover {
+  border-color: var(--lapis-azure);
+  background-color: #FFFFFF;
+}
+
+.radio-group {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.radio-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+  cursor: pointer;
+  background: var(--bg-lapis-mist);
+}
+.radio-card input {
+  margin-top: 0.25rem;
+  accent-color: var(--lapis-primary);
+}
+
+.summary-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--bg-lapis-subtle);
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-hairline);
+  margin-block: 1.5rem;
+}
+
+/* Certificate Preview */
+.certificate-frame {
+  max-width: 560px;
+  margin: 2rem auto;
+  padding: 2.5rem 2rem;
+  background-color: #FFFFFF;
+  border: 1.5px solid var(--lapis-azure);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 12px 36px rgba(24, 59, 112, 0.08);
+  text-align: center;
+}
+
+/* ==========================================================================
+   4. Progress, Dedication Wall, Transparency, About & FAQ
+   ========================================================================== */
+.search-input {
+  max-width: 480px;
+  margin: 0 auto 2.5rem;
+  display: block;
+}
+
+.dedication-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+  padding: 1.5rem 1.75rem;
+  transition: all var(--duration-smooth) var(--ease-chill);
+}
+.dedication-card:hover {
+  border-color: var(--lapis-azure);
+  box-shadow: 0 8px 24px rgba(24, 59, 112, 0.06);
+}
+
+.dedication-card__prayer {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--lapis-primary);
+  margin-bottom: 0.75rem;
+}
+
+.budget-track {
+  display: flex;
+  height: 8px;
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  margin-block: 1.5rem;
+  background-color: var(--border-hairline);
+}
+
+.faq-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+  margin-bottom: 0.85rem;
+}
+
+.faq-btn {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--lapis-primary);
+  cursor: pointer;
+}
+
+.faq-body {
+  padding: 0 1.5rem 1.25rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   Clean Architectural Footer
+   ========================================================================== */
+.site-footer {
+  background-color: var(--bg-lapis-subtle);
+  border-top: 1px solid var(--border-hairline);
+  padding-block: 4.5rem 3rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.site-footer h4 {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--lapis-primary);
+  margin-bottom: 1rem;
+}
+
+.site-footer a {
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color var(--duration-smooth) var(--ease-chill);
+}
+.site-footer a:hover {
+  color: var(--lapis-primary);
+}
+
+.hidden { display: none !important; }
+
+/* ── Accessibility: Prefers Reduced Motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

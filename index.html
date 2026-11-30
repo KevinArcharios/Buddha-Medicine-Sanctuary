@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicine Buddha Sanctuary — Lapis Lazuli Medicine Buddha · Healing Valley, Bhutan</title>
+  <meta name="description" content="Offer a piece of lapis lazuli for the 8-metre Medicine Buddha at Healing Valley, Gelephu Mindfulness City, Bhutan, led by HE The 9th Neytrul Rinpoche.">
+  
+  <!-- Chill Modern Sans Fonts: Outfit (Display & Headings) + Plus Jakarta Sans (Clean Modern Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- GSAP 3 & ScrollTrigger for subtle, silk-like transitions -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Single-Row Precision Header (h-20, No Wrapping, Ultra Clean) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <!-- Whispering Lapis & Gold Lotus Mark -->
+        <svg width="30" height="30" viewBox="0 0 36 36" fill="none" stroke="#215199" stroke-width="1.6" aria-hidden="true">
+          <path d="M18 5C15 10 13 14 13 18.5C13 22 15.2 24.5 18 24.5C20.8 24.5 23 22 23 18.5C23 14 21 10 18 5Z" stroke="#215199"/>
+          <path d="M13 21.5C9 21 6.5 17.5 6 13C10 13 13 15.5 14 19" stroke="#C59A4E"/>
+          <path d="M23 21.5C27 21 29.5 17.5 30 13C26 13 23 15.5 22 19" stroke="#C59A4E"/>
+          <path d="M8 26.5C12.5 25 23.5 25 28 26.5" stroke="#215199"/>
+        </svg>
+        <span class="brand__title">Medicine Buddha Sanctuary</span>
+      </a>
+
+      <!-- 5 Clean Desktop Nav Links -->
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#medicine-buddha">The Buddha</a></li>
+          <li><a href="#progress">Progress</a></li>
+          <li><a href="#dedication-wall">Dedication Wall</a></li>
+          <li><a href="#transparency">Transparency</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </nav>
+
+      <!-- Precision 1-Line CTA & Mobile Toggle -->
+      <div class="header-actions">
+        <a href="#offer" class="btn-cta">Offer a piece</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Clean Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#medicine-buddha">The Medicine Buddha</a></li>
+        <li><a href="#offer">Offer a piece</a></li>
+        <li><a href="#progress">Progress &amp; updates</a></li>
+        <li><a href="#dedication-wall">Dedication wall</a></li>
+        <li><a href="#transparency">Where your offering goes</a></li>
+        <li><a href="#about">About Neyphug Foundation</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact &amp; legal</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ================================================================
+         GRAND MAJESTIC SANCTUARY ENTRANCE (Full-Screen Lapis Lazuli Experience)
+         ================================================================ -->
+    <section id="sanctuary-gate" class="sanctuary-gate">
+      <!-- Ambient Golden Lapis Nebula Background -->
+      <div class="sanctuary-bg-glow" aria-hidden="true"></div>
+
+      <div class="container sanctuary-inner">
+        <!-- Floating Sacred Tibetan & Sanskrit Mantra Pill -->
+        <div class="sacred-mantra-badge gsap-gate-item">
+          <span class="mantra-dot"></span>
+          <span>Sangay Menlha · The Master of Supreme Healing</span>
+        </div>
+
+        <!-- Grand Majestic Headings -->
+        <h1 class="sanctuary-title gsap-gate-item">
+          Medicine Buddha Sanctuary
+        </h1>
+        <p class="sanctuary-subtitle gsap-gate-item">
+          8 Metres of Radiant Lapis Lazuli · Healing Valley, Gelephu Mindfulness City, Bhutan
+        </p>
+
+        <!-- Centered Majestic Medicine Buddha Statue (Large, Radiant & Holy) -->
+        <div class="grand-statue-wrap gsap-gate-item">
+          <div class="statue-aura-glow" aria-hidden="true"></div>
+          <svg class="grand-statue-svg" viewBox="0 0 340 420" role="img" aria-label="Grand 8-Metre Lapis Lazuli Medicine Buddha statue with divine aura, lotus throne, healing nectar bowl, and arura plant">
+            <defs>
+              <radialGradient id="divineAura" cx="50%" cy="32%" r="65%">
+                <stop offset="0%" stop-color="#4E8CF6" stop-opacity="0.95"/>
+                <stop offset="45%" stop-color="#2152A3" stop-opacity="0.75"/>
+                <stop offset="80%" stop-color="#102552" stop-opacity="0.2"/>
+                <stop offset="100%" stop-color="#0A1633" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="grandLapis" x1="0%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#0B1736"/>
+                <stop offset="25%" stop-color="#142C66"/>
+                <stop offset="55%" stop-color="#1D4396"/>
+                <stop offset="85%" stop-color="#2D66D6"/>
+                <stop offset="100%" stop-color="#5B93FA"/>
+              </linearGradient>
+              <linearGradient id="grandGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FCE6A8"/>
+                <stop offset="40%" stop-color="#D4A74F"/>
+                <stop offset="80%" stop-color="#FDF1CC"/>
+                <stop offset="100%" stop-color="#B88A36"/>
+              </linearGradient>
+              <clipPath id="grandBuddhaClip">
+                <circle cx="170" cy="115" r="72"/>
+                <circle cx="170" cy="72" r="11"/>
+                <ellipse cx="170" cy="110" rx="28" ry="32"/>
+                <path d="M152 138 L188 138 L226 170 C242 184 248 226 240 258 L274 292 C282 302 276 320 258 320 L82 320 C64 320 58 302 66 292 L100 258 C92 226 98 184 114 170 Z"/>
+                <path d="M54 328 C90 320 250 320 286 328 L298 356 C256 372 84 372 42 356 Z"/>
+                <rect x="36" y="358" width="268" height="20" rx="6"/>
+              </clipPath>
+            </defs>
+
+            <!-- Divine Radiant Halo Behind Buddha -->
+            <circle cx="170" cy="130" r="145" fill="url(#divineAura)"/>
+            <circle cx="170" cy="130" r="150" fill="none" stroke="rgba(244, 218, 148, 0.35)" stroke-width="1.2" stroke-dasharray="3 7"/>
+            <circle cx="170" cy="130" r="120" fill="none" stroke="rgba(244, 218, 148, 0.45)" stroke-width="1.2"/>
+
+            <!-- Statue Silhouette with Glowing Lapis Lazuli Inlay -->
+            <g clip-path="url(#grandBuddhaClip)">
+              <rect x="0" y="0" width="340" height="420" fill="#0D1C40"/>
+              <!-- Progressive Divine Lapis Fill -->
+              <rect id="grand-statue-fill" x="0" y="195" width="340" height="225" fill="url(#grandLapis)"/>
+              <!-- Sacred Pyrite Flecks in Lapis Stone -->
+              <circle cx="145" cy="245" r="1.8" fill="#FCE6A8" opacity="0.9"/>
+              <circle cx="198" cy="260" r="2" fill="#FCE6A8" opacity="0.85"/>
+              <circle cx="166" cy="292" r="1.5" fill="#FCE6A8" opacity="0.95"/>
+              <circle cx="128" cy="325" r="1.7" fill="#FCE6A8" opacity="0.8"/>
+              <circle cx="215" cy="330" r="1.5" fill="#FCE6A8" opacity="0.85"/>
+            </g>
+
+            <!-- Divine Gold Inlay Linework & Mudras -->
+            <g fill="none" stroke="url(#grandGold)" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="170" cy="115" r="72" opacity="0.95"/>
+              <circle cx="170" cy="72" r="11"/>
+              <ellipse cx="170" cy="110" rx="28" ry="32"/>
+              <path d="M156 140 C156 150 184 150 184 140"/>
+              <path d="M152 140 L114 170 C100 184 94 226 102 258 L68 292 C60 302 66 320 84 320 L256 320 C274 320 280 302 272 292 L238 258 C246 226 240 184 226 170 L188 140"/>
+              <!-- Left hand holding nectar bowl -->
+              <path d="M142 238 C142 256 198 256 198 238 Z"/>
+              <path d="M150 238 C158 230 182 230 190 238"/>
+              <!-- Right hand in Varada Mudra (giving gesture) holding Arura branch -->
+              <path d="M216 262 C224 280 236 288 248 288"/>
+              <path d="M232 276 C240 264 250 258 258 256"/>
+              <!-- Sacred Double Lotus Throne -->
+              <path d="M54 328 C90 320 250 320 286 328 L298 356 C256 372 84 372 42 356 Z"/>
+              <path d="M92 326 C102 344 112 352 122 360 M134 324 C140 344 150 354 156 362 M170 323 L170 363 M206 324 C200 344 190 354 184 362 M248 326 C238 344 228 352 218 360"/>
+              <rect x="36" y="358" width="268" height="20" rx="6"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Holy Mantra & Welcome Blessing -->
+        <p class="sanctuary-blessing gsap-gate-item">
+          “May the healing light of Medicine Buddha bring well-being to all beings.”
+        </p>
+
+        <!-- Sacred Actions: Enter Shrine or Make Offering -->
+        <div class="sanctuary-gate-actions gsap-gate-item">
+          <a href="#offer" class="btn-gate-primary">Offer a Piece of Lapis Lazuli</a>
+          <a href="#home" class="btn-gate-secondary">Enter Sanctuary &amp; Explore ↓</a>
+        </div>
+
+        <!-- 36,000 Live Counter Preview -->
+        <div class="gate-counter-strip gsap-gate-item">
+          <span>Currently Offered: <strong>14,280 of 36,000 Pieces</strong> (39.7%)</span>
+          <span class="gate-counter-dot">·</span>
+          <span>USD 28 per piece</span>
+        </div>
+      </div>
+
+      <!-- Meditative Scroll Down Indicator -->
+      <a href="#home" class="scroll-down-hint" aria-label="Scroll to sanctuary story">
+        <span class="scroll-mouse"></span>
+      </a>
+    </section>
+
+    <!-- ================================================================
+         1. HOME HERO (Story & Giving Overview)
+         ================================================================ -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text-col gsap-fade">
+          <span class="eyebrow">Healing Valley · Gelephu Mindfulness City</span>
+          <h1>A Monument of Healing &amp; Light</h1>
+          <p class="hero__lead max-prose">
+            High in the mountains of Bhutan, an 8-metre Medicine Buddha is taking shape: adorned with 36,000 pieces of lapis lazuli, each carrying a sacred prayer for the healing of all beings.
+          </p>
+
+          <!-- Minimalist Editorial Progress Component (No Card Boxes, 3px Line) -->
+          <div class="hero-progress-block" aria-live="polite">
+            <div class="hero-progress-meta">
+              <span class="hero-progress-number" id="hero-counter">14,280 of 36,000 pieces offered</span>
+              <span class="hero-progress-pct" id="hero-pct">39.7%</span>
+            </div>
+            <div class="hero-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="36000" aria-valuenow="14280" id="hero-progressbar">
+              <div class="hero-progress-fill" id="hero-progress-fill"></div>
+            </div>
+            <p style="margin-top: 0.65rem; font-size: 0.85rem; color: var(--text-light);">
+              Every piece is an equal offering to the whole Buddha (USD 28 per piece).
+            </p>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#offer" class="btn-cta">Offer a piece</a>
+            <a href="#medicine-buddha" class="btn-secondary">Learn the meaning</a>
+          </div>
+
+          <blockquote class="hero-quote">
+            “Each stone offered becomes a quiet prayer for healing in our lives and across the world.”
+            <cite>— HE The 9th Neytrul Rinpoche · Neyphug Foundation, Paro, Bhutan</cite>
+          </blockquote>
+        </div>
+
+        <!-- Frameless Medicine Buddha Artwork (Melayang Bebas di Kanvas Alabaster) -->
+        <div class="statue-stage gsap-fade">
+          <svg class="statue-svg" viewBox="0 0 320 400" role="img" aria-label="Siluet patung 8-metre Medicine Buddha melayang bebas, mengisi cahaya biru lapis lazuli seiring persembahan">
+            <defs>
+              <linearGradient id="lapisGradient" x1="0%" y1="100%" x2="0%" y2="0%">
+                <stop offset="0%" stop-color="#14284B"/>
+                <stop offset="35%" stop-color="#183B70"/>
+                <stop offset="70%" stop-color="#2B5FA8"/>
+                <stop offset="100%" stop-color="#4A84D6"/>
+              </linearGradient>
+              <linearGradient id="goldHairline" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#C59A4E"/>
+                <stop offset="50%" stop-color="#E2C288"/>
+                <stop offset="100%" stop-color="#C59A4E"/>
+              </linearGradient>
+              <!-- Silhouette Clip Path -->
+              <clipPath id="buddhaClip">
+                <circle cx="160" cy="110" r="68"/>
+                <circle cx="160" cy="70" r="10"/>
+                <ellipse cx="160" cy="106" rx="26" ry="30"/>
+                <path d="M144 132 L176 132 L212 162 C226 175 232 215 224 246 L256 278 C264 288 258 304 242 304 L78 304 C62 304 56 288 64 278 L96 246 C88 215 94 175 108 162 Z"/>
+                <path d="M52 312 C85 304 235 304 268 312 L280 338 C240 352 80 352 40 338 Z"/>
+                <rect x="34" y="340" width="252" height="18" rx="6"/>
+              </clipPath>
+            </defs>
+
+            <!-- Whispering Hairline Radiating Rings in Calm Lapis & Gold -->
+            <circle cx="160" cy="150" r="138" fill="none" stroke="rgba(33, 81, 153, 0.18)" stroke-width="1" stroke-dasharray="2 6"/>
+            <circle cx="160" cy="150" r="108" fill="none" stroke="rgba(197, 154, 78, 0.28)" stroke-width="1"/>
+
+            <!-- Silhouette Inlay: Calm Lapis Mist Base + Progressive Lapis Blue Shader -->
+            <g clip-path="url(#buddhaClip)">
+              <rect x="0" y="0" width="320" height="400" fill="#E2EBF5"/>
+              <rect id="statue-fill-rect" x="0" y="210" width="320" height="190" fill="url(#lapisGradient)" style="transition: y 1000ms cubic-bezier(0.16, 1, 0.3, 1), height 1000ms cubic-bezier(0.16, 1, 0.3, 1);"/>
+            </g>
+
+            <!-- Hairline Gold Sacred Contours -->
+            <g fill="none" stroke="url(#goldHairline)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="160" cy="110" r="68" opacity="0.85"/>
+              <circle cx="160" cy="70" r="10"/>
+              <ellipse cx="160" cy="106" rx="26" ry="30"/>
+              <path d="M148 134 C148 144 172 144 172 134"/>
+              <path d="M144 134 L108 162 C94 175 88 215 96 246 L64 278 C56 288 62 304 78 304 L242 304 C258 304 264 288 256 278 L224 246 C232 215 226 175 212 162 L176 134"/>
+              <!-- Left hand with bowl of healing nectar -->
+              <path d="M134 226 C134 242 186 242 186 226 Z"/>
+              <path d="M142 226 C148 219 172 219 178 226"/>
+              <!-- Right hand in varada mudra with arura branch -->
+              <path d="M204 248 C210 264 222 272 232 272"/>
+              <path d="M218 262 C226 250 236 244 244 242"/>
+              <!-- Lotus Throne -->
+              <path d="M52 312 C85 304 235 304 268 312 L280 338 C240 352 80 352 40 338 Z"/>
+              <path d="M88 310 C96 326 106 334 114 342 M126 308 C132 326 140 336 146 344 M160 307 L160 345 M194 308 C188 326 180 336 174 344 M232 310 C224 326 214 334 206 342"/>
+              <rect x="34" y="340" width="252" height="18" rx="6"/>
+            </g>
+          </svg>
+          <p class="statue-caption">
+            Shared progress visualization · Rises gently with lapis blue light as offerings unite.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         2. THE MEDICINE BUDDHA (Sangay Menlha)
+         ================================================================ -->
+    <section id="medicine-buddha" class="section">
+      <div class="container">
+        <div class="section-header gsap-fade">
+          <span class="eyebrow">Sangay Menlha</span>
+          <h2>The Master of Healing</h2>
+          <div class="hairline-divider"></div>
+          <p class="max-prose mx-auto">
+            The Medicine Buddha embodies the healing wisdom of all enlightened beings, radiating the deep blue light of lapis lazuli—the stone of clarity and wholeness.
+          </p>
+        </div>
+
+        <div class="grid-cards gsap-stagger">
+          <article class="arch-card">
+            <!-- Fine gold nectar bowl icon -->
+            <svg class="icon-feather" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 13a8 8 0 0 0 16 0H4Z"/><path d="M7 13c1.5-2.5 8.5-2.5 10 0"/><path d="M12 4v4"/></svg>
+            <h3>Iconography of Healing</h3>
+            <p>
+              In his left hand he holds a bowl of healing nectar; in his right, the <em>arura</em> plant of supreme medicine, vowing to free all beings from suffering of body and mind.
+            </p>
+          </article>
+
+          <article class="arch-card">
+            <!-- Fine gold jewel icon -->
+            <svg class="icon-feather" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 20 9 16 21 8 21 4 9 12 2"/><path d="M12 2v19M4 9h16"/></svg>
+            <h3>Why Lapis Lazuli</h3>
+            <p>
+              Treasured across Asia for millennia, natural lapis stone—36,000 hand-faceted pieces covering 23.2 m²—creates a living, enduring monument for generations of pilgrims.
+            </p>
+          </article>
+
+          <article class="arch-card">
+            <!-- Fine gold stupa icon -->
+            <svg class="icon-feather" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3 6h-6l3-6Z"/><path d="M7 14a5 5 0 0 1 10 0v3H7v-3Z"/><path d="M5 17h14v3H5z"/></svg>
+            <h3>Heart of Healing Valley</h3>
+            <p>
+              At the center of a 156.77-acre sanctuary in Gelephu Mindfulness City, Bhutan, 50 monks pray and study beside teaching halls, stupas, and healing gardens.
+            </p>
+          </article>
+        </div>
+
+        <div class="mantra-strip gsap-fade">
+          <span class="eyebrow" style="margin-bottom:0.4rem;">The Sacred Mantra</span>
+          <p class="mantra-text">Tayata Om Bekandze Bekandze Maha Bekandze Radza Samudgate Soha</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. OFFER A PIECE (Quiet Minimalist Giving Flow < 2 min)
+         ================================================================ -->
+    <section id="offer" class="section section--alt">
+      <div class="container">
+        <div class="section-header gsap-fade">
+          <span class="eyebrow">Sacred Offering</span>
+          <h2>Offer a Piece of Healing Light</h2>
+          <div class="hairline-divider"></div>
+          <p class="max-prose mx-auto">
+            Every piece is an equal offering to the whole Buddha. Choose your offering, write an optional prayer, and receive your certificate of offering immediately.
+          </p>
+        </div>
+
+        <div class="giving-shell gsap-fade">
+          <div class="giving-topbar">
+            <div>
+              <strong style="color:var(--lapis-primary); font-size:1.05rem;">USD 28 per piece</strong>
+              <span style="display:block; font-size:0.85rem; color:var(--text-light);">1&Prime; × 1&Prime; (2.54 cm × 2.54 cm) natural lapis lazuli</span>
+            </div>
+            <div>
+              <label for="currency-select" class="sr-only" style="position:absolute;left:-9999px;">Currency</label>
+              <select id="currency-select" class="currency-select" aria-label="Currency display">
+                <option value="USD">USD ($) — Base</option>
+                <option value="SGD">SGD (S$)</option>
+                <option value="IDR">IDR (Rp)</option>
+                <option value="BTN">BTN (Nu.)</option>
+                <option value="MYR">MYR (RM)</option>
+                <option value="EUR">EUR (€)</option>
+              </select>
+            </div>
+          </div>
+
+          <form id="offering-form" novalidate>
+            <!-- Step 1: Quantity -->
+            <div class="form-group">
+              <label class="form-label">1. Choose how many pieces to offer</label>
+              <div class="preset-grid" role="group" aria-label="Offering presets">
+                <button type="button" class="preset-btn" data-pieces="1" aria-pressed="true">
+                  <span class="preset-btn__label">One piece</span>
+                  <span class="preset-btn__pieces">1 piece</span>
+                  <span class="preset-btn__amount" data-price-for="1">USD 28</span>
+                </button>
+                <button type="button" class="preset-btn" data-pieces="3" aria-pressed="false">
+                  <span class="preset-btn__label">Three Jewels</span>
+                  <span class="preset-btn__pieces">3 pieces</span>
+                  <span class="preset-btn__amount" data-price-for="3">USD 84</span>
+                </button>
+                <button type="button" class="preset-btn" data-pieces="8" aria-pressed="false">
+                  <span class="preset-btn__label">Eight Buddhas</span>
+                  <span class="preset-btn__pieces">8 pieces</span>
+                  <span class="preset-btn__amount" data-price-for="8">USD 224</span>
+                </button>
+                <button type="button" class="preset-btn" data-pieces="12" aria-pressed="false">
+                  <span class="preset-btn__label">Twelve vows</span>
+                  <span class="preset-btn__pieces">12 pieces</span>
+                  <span class="preset-btn__amount" data-price-for="12">USD 336</span>
+                </button>
+                <button type="button" class="preset-btn" data-pieces="108" aria-pressed="false">
+                  <span class="preset-btn__label">108 offerings</span>
+                  <span class="preset-btn__pieces">108 pieces</span>
+                  <span class="preset-btn__amount" data-price-for="108">USD 3,024</span>
+                </button>
+                <button type="button" class="preset-btn" data-pieces="custom" aria-pressed="false">
+                  <span class="preset-btn__label">Your own number</span>
+                  <span class="preset-btn__pieces">Custom</span>
+                  <span class="preset-btn__amount">USD 28 / pc</span>
+                </button>
+              </div>
+
+              <div id="custom-pieces-wrap" class="hidden" style="margin-top: 0.75rem;">
+                <label for="custom-pieces" class="form-label">Enter number of pieces</label>
+                <input type="number" id="custom-pieces" class="form-input" min="1" max="21720" value="5">
+              </div>
+            </div>
+
+            <!-- Step 2: Optional Dedication -->
+            <div class="form-group">
+              <label for="dedication-input" class="form-label">2. Dedicate your offering (optional)</label>
+              <p class="form-hint">Your dedication is remembered in prayers at the statue’s consecration.</p>
+              <div class="chip-row">
+                <button type="button" class="phrase-chip" data-phrase="For the healing of ">For the healing of…</button>
+                <button type="button" class="phrase-chip" data-phrase="In memory of ">In memory of…</button>
+                <button type="button" class="phrase-chip" data-phrase="For the well-being of ">For the well-being of…</button>
+              </div>
+              <textarea id="dedication-input" class="form-textarea" placeholder="For the healing of my family, and for peace across all lands…"></textarea>
+            </div>
+
+            <!-- Step 3: Visibility -->
+            <div class="form-group">
+              <span class="form-label">3. How should your name appear?</span>
+              <div class="radio-group">
+                <label class="radio-card">
+                  <input type="radio" name="visibility" value="public" checked>
+                  <span>
+                    <strong>Show on Dedication Wall</strong>
+                    <span style="display:block; font-size:0.85rem; color:var(--text-muted);">Share your prayer with fellow devotees worldwide.</span>
+                  </span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="visibility" value="anonymous">
+                  <span>
+                    <strong>Make my offering anonymously</strong>
+                    <span style="display:block; font-size:0.85rem; color:var(--text-muted);">Honoured in prayer without public listing.</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Step 4: Donor Details & Payment -->
+            <div style="display:grid; gap:1.25rem; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); margin-bottom:1.5rem;">
+              <div>
+                <label for="donor-name" class="form-label">Your name</label>
+                <input type="text" id="donor-name" class="form-input" required placeholder="e.g. Tenzin Dorji">
+              </div>
+              <div>
+                <label for="donor-email" class="form-label">Email address</label>
+                <input type="email" id="donor-email" class="form-input" required placeholder="you@example.com">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="payment-method" class="form-label">Payment method</label>
+              <select id="payment-method" class="form-input">
+                <option value="card">Credit / Debit Card (Visa, Mastercard, Amex)</option>
+                <option value="paynow">PayNow (Singapore)</option>
+                <option value="qris">QRIS / Bank Transfer (Indonesia)</option>
+                <option value="fpx">FPX / GrabPay (Malaysia)</option>
+                <option value="bhutan">Bhutan Local Bank Transfer</option>
+              </select>
+            </div>
+
+            <div id="form-error" class="hidden" role="alert" style="color:#991B1B; background:#FEF2F2; padding:0.75rem 1rem; border-radius:var(--radius-xs); margin-bottom:1rem; font-size:0.9rem;"></div>
+
+            <div class="summary-strip">
+              <div>
+                <div style="font-size:0.84rem; color:var(--text-light);">Summary</div>
+                <strong id="summary-text" style="font-family:var(--font-serif); font-size:1.35rem; color:var(--lapis-primary);">1 piece · USD 28</strong>
+              </div>
+              <button type="submit" class="btn-cta">Complete offering</button>
+            </div>
+          </form>
+
+          <!-- Thank-You Screen (Instant Certificate Preview) -->
+          <div id="thankyou-panel" class="hidden" style="text-align:center; padding:1rem 0;" aria-live="polite">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B59149" stroke-width="1.75" style="margin:0 auto 1rem;"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-5"/></svg>
+            <h2>Thank You for Your Offering</h2>
+            <p class="max-prose mx-auto" style="font-size:1.05rem;">
+              Your offering has become part of the Medicine Buddha. May its merit bring healing to you, your loved ones, and all sentient beings.
+            </p>
+
+            <div class="certificate-frame">
+              <div style="font-size:0.72rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold-accent); font-weight:600;">Neyphug Foundation · Paro, Bhutan</div>
+              <h4 style="font-size:1.6rem; color:var(--lapis-primary); margin:0.4rem 0;">Certificate of Offering</h4>
+              <p style="font-size:0.88rem; margin-bottom:1rem;">Lapis Lazuli Medicine Buddha · Healing Valley</p>
+              <p style="margin-bottom:0.35rem; font-size:0.88rem;">Presented with gratitude to</p>
+              <p id="cert-name" style="font-family:var(--font-serif); font-size:1.5rem; font-weight:600; color:var(--lapis-primary); margin-bottom:0.35rem;">Devotee</p>
+              <p id="cert-pieces" style="font-weight:600; font-size:0.95rem; margin-bottom:0.5rem;">1 piece of Lapis Lazuli (USD 28)</p>
+              <p id="cert-dedication" style="font-style:italic; font-family:var(--font-serif); font-size:1.15rem; color:var(--lapis-primary); margin-bottom:0.85rem;"></p>
+              <div style="font-size:0.8rem; color:var(--text-light);">Sent to <span id="cert-email"></span>.</div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.75rem; margin-top:1.5rem;">
+              <a id="share-whatsapp" href="#" target="_blank" rel="noopener" class="btn-secondary" style="font-size:0.88rem;">WhatsApp</a>
+              <a id="share-facebook" href="#" target="_blank" rel="noopener" class="btn-secondary" style="font-size:0.88rem;">Facebook</a>
+              <button type="button" id="share-wechat" class="btn-secondary" style="font-size:0.88rem;">WeChat</button>
+              <button type="button" id="make-another-btn" class="btn-cta" style="font-size:0.88rem;">Make another offering</button>
+            </div>
+            <p id="wechat-copied" class="hidden" style="margin-top:0.65rem; font-size:0.85rem; color:var(--forest-deep);">Copied to clipboard for WeChat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. PROGRESS AND UPDATES
+         ================================================================ -->
+    <section id="progress" class="section">
+      <div class="container">
+        <div class="section-header gsap-fade">
+          <span class="eyebrow">Sanctuary Chronicle</span>
+          <h2>Watching the Buddha Take Shape</h2>
+          <div class="hairline-divider"></div>
+          <p class="max-prose mx-auto">
+            Piece by piece, offering by offering, the statue comes to life from first stone to consecration.
+          </p>
+        </div>
+
+        <div class="grid-cards gsap-stagger">
+          <article class="arch-card">
+            <span class="eyebrow">November 2026</span>
+            <h3>Artisans calibrate 1&Prime; × 1&Prime; lapis tiles</h3>
+            <p>Master stonecutters inspect deep-blue lapis blocks and calibrate the 2.54 cm facets for the 8-metre figure.</p>
+          </article>
+          <article class="arch-card">
+            <span class="eyebrow">October 2026</span>
+            <h3>Foundation blessing ceremony</h3>
+            <p>HE The 9th Neytrul Rinpoche and Neyphug monks led sacred prayers at the hilltop in Gelephu Mindfulness City.</p>
+          </article>
+          <article class="arch-card">
+            <span class="eyebrow">Consecration</span>
+            <h3>Date to be announced</h3>
+            <p>Once all 36,000 pieces are offered, consecration will take place with an online broadcast for all devotees.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. DEDICATION WALL
+         ================================================================ -->
+    <section id="dedication-wall" class="section section--alt">
+      <div class="container">
+        <div class="section-header gsap-fade">
+          <span class="eyebrow">Offerings of the Heart</span>
+          <h2>Dedication Wall</h2>
+          <div class="hairline-divider"></div>
+          <p class="max-prose mx-auto">
+            Each public prayer is held in daily devotion by the sangha. Anonymous offerings are remembered in prayer.
+          </p>
+        </div>
+
+        <input type="search" id="dedication-search" class="form-input search-input" placeholder="Search by name, prayer, or city…">
+
+        <div class="grid-cards" id="dedication-grid" style="grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         6. WHERE YOUR OFFERING GOES (Transparency)
+         ================================================================ -->
+    <section id="transparency" class="section">
+      <div class="container">
+        <div class="section-header gsap-fade">
+          <span class="eyebrow">Trust &amp; Transparency</span>
+          <h2>Every Offering, Carefully Held</h2>
+          <div class="hairline-divider"></div>
+          <p class="max-prose mx-auto">
+            Managed with utmost fiduciary stewardship by the Neyphug Foundation.
+          </p>
+        </div>
+
+        <div class="arch-card" style="max-width:820px; margin-inline:auto;">
+          <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:1rem;">
+            <h3 style="margin-bottom:0;">Fundraising Target: USD 1,008,000</h3>
+            <span style="font-size:0.9rem; color:var(--text-light);">36,000 pieces × USD 28</span>
+          </div>
+
+          <div class="budget-track" aria-label="Budget distribution">
+            <div style="width:48%; background:var(--lapis-primary);" title="Lapis stone & cutting (48%)"></div>
+            <div style="width:28%; background:var(--gold-accent);" title="Artisans & sculpting (28%)"></div>
+            <div style="width:16%; background:var(--forest-deep);" title="Foundation & structure (16%)"></div>
+            <div style="width:8%; background:var(--text-light);" title="Certificates & care (8%)"></div>
+          </div>
+
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:1.5rem; margin-top:1.5rem;">
+            <div>
+              <p><strong>48% · Lapis Lazuli Stone &amp; Faceting</strong><br><span style="font-size:0.86rem; color:var(--text-muted);">Sourcing and cutting 36,000 natural 1&Prime; tiles.</span></p>
+              <p><strong>28% · Sculpting &amp; Traditional Inlay</strong><br><span style="font-size:0.86rem; color:var(--text-muted);">Master Bhutanese artisans and sacred metalwork.</span></p>
+            </div>
+            <div>
+              <p><strong>16% · Foundation &amp; Structural Engineering</strong><br><span style="font-size:0.86rem; color:var(--text-muted);">Hilltop sanctuary construction in Healing Valley.</span></p>
+              <p><strong>8% · Donor Care &amp; Operational Audits</strong><br><span style="font-size:0.86rem; color:var(--text-muted);">Digital certificates, transparency, and administration.</span></p>
+            </div>
+          </div>
+
+          <div style="margin-top:1.25rem; padding-top:1.25rem; border-top:1px solid var(--border-hairline); font-size:0.9rem;">
+            <strong>Surplus Policy:</strong> Any surplus directly supports Healing Valley’s Dharma Teaching Hall and the resident monastic sangha.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         7. ABOUT NEYPHUG FOUNDATION & RINPOCHE
+         ================================================================ -->
+    <section id="about" class="section section--alt">
+      <div class="container">
+        <div class="section-header gsap-fade">
+          <span class="eyebrow">Lineage &amp; Stewardship</span>
+          <h2>Who Is Behind This Sanctuary</h2>
+          <div class="hairline-divider"></div>
+        </div>
+
+        <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:2.5rem; margin-bottom:2.5rem;">
+          <article class="arch-card">
+            <h3>Neyphug Foundation</h3>
+            <p>
+              Founded as the registered non-profit organization of Neyphug Monastery in Paro, Bhutan (with supporting branches in Singapore and Indonesia), coordinating student sponsorships, heritage restoration, and humanitarian care.
+            </p>
+            <p style="margin-bottom:0;">
+              Rooted in over 500 years of unbroken spiritual lineage in the Kingdom of Bhutan.
+            </p>
+          </article>
+
+          <article class="arch-card">
+            <h3>HE The 9th Neyphug Trulku Rinpoche</h3>
+            <p>
+              Born in Bhutan in 1980, recognized at age nine by Kyabje Dilgo Khyentse Rinpoche, and graduated as a Professor of Buddhism. He received Karma Chagme’s sky-treasure teachings on the Medicine Buddha from root guru H.H. Thubten Palzang Rinpoche.
+            </p>
+            <p style="margin-bottom:0;">
+              Carrying this lineage forward with warmth, clarity, and boundless dedication.
+            </p>
+          </article>
+        </div>
+
+        <div class="arch-card">
+          <h3>Healing Valley: The Global Centre for Human Flourishing</h3>
+          <p class="max-prose">
+            Envisioned as “Bhutan’s Gift to Humanity” across 156.77 acres in Gelephu Mindfulness City:
+          </p>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:1.25rem; margin-top:1rem; font-size:0.88rem;">
+            <div><strong>1. Medicine Buddha Sanctuary</strong><br><span style="color:var(--text-muted);">Spiritual heart & 8m statue.</span></div>
+            <div><strong>2. Healing Valley Institute</strong><br><span style="color:var(--text-muted);">Human flourishing education.</span></div>
+            <div><strong>3. Integrative Healing Centre</strong><br><span style="color:var(--text-muted);">Ancient & modern therapies.</span></div>
+            <div><strong>4. Yukha – Living Village</strong><br><span style="color:var(--text-muted);">Organic farming & stays.</span></div>
+            <div><strong>5. Artisan Village</strong><br><span style="color:var(--text-muted);">Traditional creative healing.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         8. FAQ
+         ================================================================ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header gsap-fade">
+          <span class="eyebrow">Clarity &amp; Answers</span>
+          <h2>Frequently Asked Questions</h2>
+          <div class="hairline-divider"></div>
+        </div>
+
+        <div style="max-width:760px; margin-inline:auto;">
+          <div class="faq-card">
+            <button type="button" class="faq-btn" aria-expanded="true">
+              <span>Do I own a piece of the statue?</span>
+              <span aria-hidden="true">−</span>
+            </button>
+            <div class="faq-body">
+              No. Each piece is an offering to the Medicine Buddha, not a purchase. The statue belongs to the sangha and all sentient beings.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Can I choose where my piece goes?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body hidden">
+              Every piece is an equal offering to the whole Buddha. There are no individual spots or premium zones.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Can I make an offering on behalf of someone else?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body hidden">
+              Yes. You can enter their name in the dedication for healing, in memory, or as a spiritual blessing.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Will I receive a receipt and certificate?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body hidden">
+              Yes, sent immediately to your email alongside an official digital Certificate of Offering.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>What happens when all 36,000 pieces are offered?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body hidden">
+              The counter stops cleanly at 36,000. Surplus offerings support the Dharma Teaching Hall and the monastic sangha.
+            </div>
+          </div>
+
+          <div class="faq-card">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Can I visit the statue in Bhutan?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-body hidden">
+              Visiting guidelines for Healing Valley, Gelephu Mindfulness City will be published upon opening. Consecration will also be streamed online.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       9. ARCHITECTURAL MINIMALIST FOOTER (Contact, Legal, Secondary Nav)
+       ================================================================ -->
+  <footer id="contact" class="site-footer">
+    <div class="container" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:3rem;">
+      <div>
+        <h4 style="font-family:var(--font-serif); font-size:1.25rem; text-transform:none; letter-spacing:0; color:var(--lapis-primary);">Medicine Buddha Sanctuary</h4>
+        <p style="font-size:0.9rem; line-height:1.7;">
+          The Spiritual Heart of Healing Valley · Destination 1 of 5 in Gelephu Mindfulness City, Bhutan.
+        </p>
+        <p style="font-size:0.84rem; color:var(--text-light);">
+          Managed by Neyphug Foundation, Paro, Bhutan. Registered Non-Profit Organization.
+        </p>
+      </div>
+
+      <div>
+        <h4>Contact &amp; Inquiries</h4>
+        <p style="font-size:0.9rem;">
+          For questions on offerings, dedications, or pilgrimages:<br>
+          <a href="mailto:offerings@neyphugfoundation.org">offerings@neyphugfoundation.org</a><br>
+          Paro, Kingdom of Bhutan
+        </p>
+      </div>
+
+      <div>
+        <h4>Trust &amp; Legal</h4>
+        <ul style="list-style:none; padding:0; margin:0; display:grid; gap:0.45rem; font-size:0.9rem;">
+          <li><a href="#transparency">Financial Transparency</a></li>
+          <li><a href="#faq">Donor Privacy (Never sold or shared)</a></li>
+          <li><a href="#faq">Terms of Offering &amp; Refund Policy</a></li>
+          <li><a href="deliverables.html">Section 7 Concept Note Deliverables</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
